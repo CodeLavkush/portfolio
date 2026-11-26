@@ -730,8 +730,6 @@
         activeNav: 'home',
         activeOrbitNode: 'core',
         isDesktopLocked: false,
-        customResumeUrl: null,
-        customResumeName: 'BSc_IT_FullStack_Resume.pdf',
         toastTimer: null,
         copyTimer: null
       };
@@ -1134,95 +1132,6 @@
         });
       }
 
-      // Show Floating Toast Notification
-      function showResumeToast(text) {
-        const toast = document.getElementById('resume-toast');
-        const toastText = document.getElementById('resume-toast-text');
-        if (!toast || !toastText) return;
-
-        toastText.textContent = text;
-        toast.classList.remove('hidden');
-        toast.classList.add('flex');
-
-        if (state.toastTimer) clearTimeout(state.toastTimer);
-        state.toastTimer = setTimeout(() => {
-          toast.classList.add('hidden');
-          toast.classList.remove('flex');
-        }, 3000);
-      }
-
-      // Generate Authentic Student Resume PDF Blob in Memory
-      function generateAuthenticStudentResumePDF() {
-        const lines = [
-          'BSC INFORMATION TECHNOLOGY STUDENT - FULL-STACK DEVELOPER',
-          'Status: Open to Internships',
-          'Role: Full-Stack Developer | BSc IT Student | UI/UX Enthusiast',
-          'Email: mauryalavkush19@gmail.com | GitHub: github.com/codelavkush | LinkedIn: linkedin.com/in/lavkush-maurya-198487372',
-          '--------------------------------------------------------------------------------',
-          'SUMMARY',
-          'BSc Information Technology student focused on system architecture, workflow planning,',
-          'modern full-stack engineering, and AI-assisted application development.',
-          '--------------------------------------------------------------------------------',
-          'FEATURED PROJECTS',
-          '1. MENTRIX - AI-Powered Academic Assistant',
-          '   Tech: React, Redux, Node.js, Express.js, Python, FastAPI, PostgreSQL, Prisma,',
-          '         Redis, Qdrant, Gemini API, LangChain, Docker',
-          '   Details: Document processing, RAG AI chat, quizzes, flashcards, notes, and OCR.',
-          '   Contribution: Independent workflow planning, system architecture, and integration.',
-          '',
-          '2. ANISCOPE - Full-Stack Movie Showcase & Discovery Platform',
-          '   Tech: React, Node.js, Express, MongoDB, Redis, BullMQ, Supabase, Docker, GSAP',
-          '   Details: OTP auth, movie browsing/submission, GSAP infinite scroll, queue workers.',
-          '   Contribution: Application flow design and queue-driven architecture planning.',
-          '--------------------------------------------------------------------------------',
-          'TECHNICAL SKILLS',
-          'Frontend : HTML, CSS, JavaScript, React, Redux',
-          'Backend  : Node.js, Express, Python, FastAPI',
-          'Database : PostgreSQL, MongoDB, Redis, Qdrant',
-          'Tools    : GitHub, Docker, Postman',
-          'Design   : Figma, UI/UX, Wireframing, Graphic Design'
-        ];
-
-        const escapePdfText = (str) =>
-          str.replace(/\\/g, '\\\\').replace(/\(/g, '\\(').replace(/\)/g, '\\)');
-
-        let contentStream = 'BT\n/F1 16 Tf\n48 750 Td\n(PORTFOLIO RESUME - BSC IT STUDENT) Tj\n';
-        contentStream += '/F1 10 Tf\n0 -22 Td\n';
-
-        lines.forEach((line, idx) => {
-          if (idx > 0) {
-            contentStream += '0 -15 Td\n';
-          }
-          contentStream += `(${escapePdfText(line)}) Tj\n`;
-        });
-        contentStream += 'ET';
-
-        const objects = [
-          '1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj',
-          '2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj',
-          '3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>\nendobj',
-          '4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>\nendobj',
-          `5 0 obj\n<< /Length ${contentStream.length} >>\nstream\n${contentStream}\nendstream\nendobj`
-        ];
-
-        let pdf = '%PDF-1.4\n';
-        const offsets = [0];
-        objects.forEach((obj) => {
-          offsets.push(pdf.length);
-          pdf += obj + '\n';
-        });
-
-        const xrefOffset = pdf.length;
-        pdf += `xref\n0 ${objects.length + 1}\n`;
-        pdf += '0000000000 65535 f \n';
-        for (let i = 1; i <= objects.length; i++) {
-          pdf += `${String(offsets[i]).padStart(10, '0')} 00000 n \n`;
-        }
-        pdf += `trailer\n<< /Size ${objects.length + 1} /Root 1 0 R >>\nstartxref\n${xrefOffset}\n%%EOF`;
-
-        return new Blob([pdf], { type: 'application/pdf' });
-      }
-
       // Copy Email Address to Clipboard
       function handleCopyEmail() {
         if (navigator.clipboard) {
@@ -1301,18 +1210,6 @@
             setActiveNav(tab.getAttribute('data-nav'));
           });
         });
-
-        // Resume Buttons & File Input
-        const fileInput = document.getElementById('resume-file-input');
-        document.querySelectorAll('[data-resume-download]').forEach((btn) => {
-          btn.addEventListener('click', handleResumeDownload);
-        });
-        document.querySelectorAll('[data-resume-upload-trigger]').forEach((btn) => {
-          btn.addEventListener('click', () => fileInput && fileInput.click());
-        });
-        if (fileInput) {
-          fileInput.addEventListener('change', handleResumeUpload);
-        }
 
         // Copy Email Buttons
         document.querySelectorAll('[data-copy-email]').forEach((btn) => {
