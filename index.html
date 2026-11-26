@@ -1,24 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IT Portfolio — Full-Stack Developer</title>
+  <title>Lavkush Maurya — Portfolio</title>
 
   <!-- Google Fonts: Fredoka & Nunito for playful cartoonist typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
 
   <!-- Font Awesome 6 Icons -->
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-    crossorigin="anonymous"
-  />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous" />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -58,23 +55,49 @@
 
     /* Keyframe animations replacing Framer Motion */
     @keyframes spinSlow {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(360deg);
+      }
     }
 
     @keyframes floatEven {
-      0%, 100% { transform: translateY(0px) rotate(var(--tilt, 0deg)); }
-      50% { transform: translateY(-3px) rotate(var(--tilt, 0deg)); }
+
+      0%,
+      100% {
+        transform: translateY(0px) rotate(var(--tilt, 0deg));
+      }
+
+      50% {
+        transform: translateY(-3px) rotate(var(--tilt, 0deg));
+      }
     }
 
     @keyframes floatOdd {
-      0%, 100% { transform: translateY(0px) rotate(var(--tilt, 0deg)); }
-      50% { transform: translateY(3px) rotate(var(--tilt, 0deg)); }
+
+      0%,
+      100% {
+        transform: translateY(0px) rotate(var(--tilt, 0deg));
+      }
+
+      50% {
+        transform: translateY(3px) rotate(var(--tilt, 0deg));
+      }
     }
 
     @keyframes modalPop {
-      0% { opacity: 0; transform: scale(0.93) translateY(10px); }
-      100% { opacity: 1; transform: scale(1) translateY(0); }
+      0% {
+        opacity: 0;
+        transform: scale(0.93) translateY(10px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
     }
 
     .animate-sunburst {
@@ -107,9 +130,11 @@
     .comic-btn {
       transition: transform 0.14s ease, background-color 0.15s ease, box-shadow 0.14s ease;
     }
+
     .comic-btn:hover {
       transform: translate(-1px, -1px);
     }
+
     .comic-btn:active {
       transform: translate(2px, 2px);
       box-shadow: 1px 1px 0px #2A1F14 !important;
@@ -118,10 +143,12 @@
     .project-card {
       transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.18s ease;
     }
+
     .project-card:hover {
       transform: translateY(-3px) rotate(var(--card-tilt, 0deg));
       box-shadow: 6px 6px 0px #2A1F14;
     }
+
     .project-card:active {
       transform: translate(2px, 2px);
       box-shadow: 2px 2px 0px #2A1F14;
@@ -130,11 +157,13 @@
     .monogram-badge {
       transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
     }
+
     .monogram-badge:hover {
       transform: rotate(-8deg) scale(1.07);
     }
   </style>
 </head>
+
 <body class="w-full overflow-x-hidden bg-[#FFF7E1] text-[#2A1F14] selection:bg-[#FFD54F] selection:text-[#2A1F14]">
 
   <!-- Ambient Halftone & Warm Glow Backdrop -->
@@ -146,44 +175,37 @@
   </div>
 
   <!-- Main Responsive Container -->
-  <div
-    id="app-shell"
-    class="relative z-10 w-full max-w-[1600px] mx-auto px-3 sm:px-5 lg:px-6 2xl:px-8 py-2.5 sm:py-3 flex flex-col justify-between gap-2.5 sm:gap-3 min-h-dvh"
-  >
+  <div id="app-shell"
+    class="relative z-10 w-full max-w-[1600px] mx-auto px-3 sm:px-5 lg:px-6 2xl:px-8 py-2.5 sm:py-3 flex flex-col justify-between gap-2.5 sm:gap-3 min-h-dvh">
     <!-- 1. COMPACT TOP NAVIGATION BAR -->
-    <header class="shrink-0 rounded-2xl border-[2.5px] border-[#2A1F14] bg-[#FFE8A1] px-3 sm:px-5 py-2 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-between gap-2 shadow-[4px_4px_0px_#2A1F14]">
+    <header
+      class="shrink-0 rounded-2xl border-[2.5px] border-[#2A1F14] bg-[#FFE8A1] px-3 sm:px-5 py-2 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-between gap-2 shadow-[4px_4px_0px_#2A1F14]">
       <!-- Brand + Mobile Resume -->
       <div class="flex items-center justify-between gap-2">
         <div class="flex items-center gap-2.5 min-w-0">
-          <div class="monogram-badge w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-[#FFD54F] border-2 border-[#2A1F14] flex items-center justify-center shadow-[2px_2px_0px_#2A1F14] shrink-0">
-            <span class="font-mono font-black text-xs tracking-tighter text-[#2A1F14]">IT</span>
+          <div
+            class="monogram-badge w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-[#FFD54F] border-2 border-[#2A1F14] flex items-center justify-center shadow-[2px_2px_0px_#2A1F14] shrink-0">
+            <span class="font-mono font-black text-xs tracking-tighter text-[#2A1F14]">LM</span>
           </div>
           <div class="leading-tight truncate">
             <span class="text-xs sm:text-sm font-black tracking-tight text-[#2A1F14] block truncate">
-              Portfolio
+              LAVKUSH MAURYA
             </span>
           </div>
         </div>
 
         <!-- Mobile Resume Buttons -->
         <div class="flex items-center gap-1.5 sm:hidden">
-          <div class="inline-flex items-center rounded-xl border-2 border-[#2A1F14] bg-[#FFF7E1] shadow-[2px_2px_0px_#2A1F14] overflow-hidden">
-            <button
-              type="button"
-              data-resume-download
-              title="Download Resume PDF"
-              class="min-h-[38px] inline-flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-extrabold text-[#2A1F14] hover:bg-[#FFD54F] transition-colors cursor-pointer"
-            >
+          <div
+            class="inline-flex items-center rounded-xl border-2 border-[#2A1F14] bg-[#FFF7E1] shadow-[2px_2px_0px_#2A1F14] overflow-hidden">
+            <button type="button" data-resume-download title="Download Resume PDF"
+              class="min-h-[38px] inline-flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-extrabold text-[#2A1F14] hover:bg-[#FFD54F] transition-colors cursor-pointer">
               <i class="fa-solid fa-file-arrow-down text-xs text-[#2A1F14]" aria-hidden="true"></i>
               <span>Resume</span>
             </button>
-            <button
-              type="button"
-              data-resume-upload-trigger
-              title="Supply custom Resume PDF file"
+            <button type="button" data-resume-upload-trigger title="Supply custom Resume PDF file"
               aria-label="Upload custom Resume PDF"
-              class="min-h-[38px] min-w-[38px] flex items-center justify-center px-2 py-1 border-l-2 border-[#2A1F14] bg-[#A3B454] text-[#2A1F14] hover:bg-[#FFD54F] transition-colors cursor-pointer"
-            >
+              class="min-h-[38px] min-w-[38px] flex items-center justify-center px-2 py-1 border-l-2 border-[#2A1F14] bg-[#A3B454] text-[#2A1F14] hover:bg-[#FFD54F] transition-colors cursor-pointer">
               <i class="fa-solid fa-file-arrow-up text-xs text-[#2A1F14]" aria-hidden="true"></i>
             </button>
           </div>
@@ -191,39 +213,25 @@
       </div>
 
       <!-- Compact In-Page Navigation -->
-      <nav
-        aria-label="Primary Portfolio Navigation"
-        class="grid grid-cols-4 sm:flex items-center gap-1 bg-[#FFF7E1] border-2 border-[#2A1F14] rounded-xl p-1 shadow-[2px_2px_0px_#2A1F14]"
-      >
-        <button
-          type="button"
-          data-nav="home"
-          class="nav-tab min-h-[36px] sm:min-h-[32px] inline-flex items-center justify-center gap-1.5 px-2 sm:px-3 py-1 rounded-lg text-xs font-extrabold transition-all cursor-pointer text-center bg-[#FFD54F] text-[#2A1F14] border-2 border-[#2A1F14]"
-        >
+      <nav aria-label="Primary Portfolio Navigation"
+        class="grid grid-cols-4 sm:flex items-center gap-1 bg-[#FFF7E1] border-2 border-[#2A1F14] rounded-xl p-1 shadow-[2px_2px_0px_#2A1F14]">
+        <button type="button" data-nav="home"
+          class="nav-tab min-h-[36px] sm:min-h-[32px] inline-flex items-center justify-center gap-1.5 px-2 sm:px-3 py-1 rounded-lg text-xs font-extrabold transition-all cursor-pointer text-center bg-[#FFD54F] text-[#2A1F14] border-2 border-[#2A1F14]">
           <i class="fa-solid fa-house text-[11px] text-[#2A1F14]" aria-hidden="true"></i>
           <span>Home</span>
         </button>
-        <button
-          type="button"
-          data-nav="projects"
-          class="nav-tab min-h-[36px] sm:min-h-[32px] inline-flex items-center justify-center gap-1.5 px-2 sm:px-3 py-1 rounded-lg text-xs font-extrabold transition-all cursor-pointer text-center text-[#2A1F14] hover:bg-[#FFB366]/55 border-2 border-transparent"
-        >
+        <button type="button" data-nav="projects"
+          class="nav-tab min-h-[36px] sm:min-h-[32px] inline-flex items-center justify-center gap-1.5 px-2 sm:px-3 py-1 rounded-lg text-xs font-extrabold transition-all cursor-pointer text-center text-[#2A1F14] hover:bg-[#FFB366]/55 border-2 border-transparent">
           <i class="fa-solid fa-folder-open text-[11px] text-[#2A1F14]" aria-hidden="true"></i>
           <span>Projects</span>
         </button>
-        <button
-          type="button"
-          data-nav="skills"
-          class="nav-tab min-h-[36px] sm:min-h-[32px] inline-flex items-center justify-center gap-1.5 px-2 sm:px-3 py-1 rounded-lg text-xs font-extrabold transition-all cursor-pointer text-center text-[#2A1F14] hover:bg-[#FFB366]/55 border-2 border-transparent"
-        >
+        <button type="button" data-nav="skills"
+          class="nav-tab min-h-[36px] sm:min-h-[32px] inline-flex items-center justify-center gap-1.5 px-2 sm:px-3 py-1 rounded-lg text-xs font-extrabold transition-all cursor-pointer text-center text-[#2A1F14] hover:bg-[#FFB366]/55 border-2 border-transparent">
           <i class="fa-solid fa-layer-group text-[11px] text-[#2A1F14]" aria-hidden="true"></i>
           <span>Skills</span>
         </button>
-        <button
-          type="button"
-          data-nav="contact"
-          class="nav-tab min-h-[36px] sm:min-h-[32px] inline-flex items-center justify-center gap-1.5 px-2 sm:px-3 py-1 rounded-lg text-xs font-extrabold transition-all cursor-pointer text-center text-[#2A1F14] hover:bg-[#FFB366]/55 border-2 border-transparent"
-        >
+        <button type="button" data-nav="contact"
+          class="nav-tab min-h-[36px] sm:min-h-[32px] inline-flex items-center justify-center gap-1.5 px-2 sm:px-3 py-1 rounded-lg text-xs font-extrabold transition-all cursor-pointer text-center text-[#2A1F14] hover:bg-[#FFB366]/55 border-2 border-transparent">
           <i class="fa-solid fa-envelope text-[11px] text-[#2A1F14]" aria-hidden="true"></i>
           <span>Contact</span>
         </button>
@@ -231,7 +239,8 @@
 
       <!-- Desktop/Tablet Internship Status + Resume Controls -->
       <div class="hidden sm:flex items-center gap-2">
-        <div class="hidden lg:inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#A3B454] border-2 border-[#2A1F14] text-[11px] font-extrabold text-[#2A1F14] shadow-[2px_2px_0px_#2A1F14]">
+        <div
+          class="hidden lg:inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#A3B454] border-2 border-[#2A1F14] text-[11px] font-extrabold text-[#2A1F14] shadow-[2px_2px_0px_#2A1F14]">
           <span class="relative flex h-2 w-2">
             <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#FFF7E1] opacity-90"></span>
             <span class="relative inline-flex rounded-full h-2 w-2 bg-[#2A1F14]"></span>
@@ -239,23 +248,16 @@
           <span>Open to Internships</span>
         </div>
 
-        <div class="inline-flex items-center rounded-xl border-2 border-[#2A1F14] bg-[#FFF7E1] shadow-[2px_2px_0px_#2A1F14] overflow-hidden">
-          <button
-            type="button"
-            data-resume-download
-            title="Download Resume PDF"
-            class="min-h-[34px] inline-flex items-center gap-1.5 px-3 py-1 text-xs font-extrabold text-[#2A1F14] hover:bg-[#FFD54F] transition-colors cursor-pointer"
-          >
+        <div
+          class="inline-flex items-center rounded-xl border-2 border-[#2A1F14] bg-[#FFF7E1] shadow-[2px_2px_0px_#2A1F14] overflow-hidden">
+          <button type="button" data-resume-download title="Download Resume PDF"
+            class="min-h-[34px] inline-flex items-center gap-1.5 px-3 py-1 text-xs font-extrabold text-[#2A1F14] hover:bg-[#FFD54F] transition-colors cursor-pointer">
             <i class="fa-solid fa-file-arrow-down text-xs text-[#2A1F14]" aria-hidden="true"></i>
             <span>Resume</span>
           </button>
-          <button
-            type="button"
-            data-resume-upload-trigger
-            title="Supply custom Resume PDF file"
+          <button type="button" data-resume-upload-trigger title="Supply custom Resume PDF file"
             aria-label="Upload custom Resume PDF"
-            class="min-h-[34px] min-w-[34px] flex items-center justify-center px-2 py-1 border-l-2 border-[#2A1F14] bg-[#FFB366] text-[#2A1F14] hover:bg-[#FFD54F] transition-colors cursor-pointer"
-          >
+            class="min-h-[34px] min-w-[34px] flex items-center justify-center px-2 py-1 border-l-2 border-[#2A1F14] bg-[#FFB366] text-[#2A1F14] hover:bg-[#FFD54F] transition-colors cursor-pointer">
             <i class="fa-solid fa-file-arrow-up text-xs text-[#2A1F14]" aria-hidden="true"></i>
           </button>
         </div>
@@ -265,40 +267,35 @@
     </header>
 
     <!-- Floating Cartoon Toast for Resume Feedback -->
-    <div
-      id="resume-toast"
+    <div id="resume-toast"
       class="hidden fixed top-16 right-4 sm:right-6 z-40 px-3.5 py-2 rounded-xl bg-[#A3B454] border-2 border-[#2A1F14] text-xs font-extrabold text-[#2A1F14] shadow-[3px_3px_0px_#2A1F14] items-center gap-2"
-      role="status"
-      aria-live="polite"
-    >
+      role="status" aria-live="polite">
       <i class="fa-solid fa-circle-check text-xs text-[#2A1F14]" aria-hidden="true"></i>
       <span id="resume-toast-text"></span>
     </div>
 
     <!-- 2. UPPER HERO & CARTOON ARCHITECTURE GRID -->
-    <section
-      id="hero-zone"
-      aria-label="Introduction and System Architecture"
-      class="grid grid-cols-1 lg:grid-cols-12 gap-2.5 lg:gap-3 min-h-0"
-    >
+    <section id="hero-zone" aria-label="Introduction and System Architecture"
+      class="grid grid-cols-1 lg:grid-cols-12 gap-2.5 lg:gap-3 min-h-0">
       <!-- Left Hero Card (7 cols) -->
-      <div class="lg:col-span-7 rounded-2xl border-[2.5px] border-[#2A1F14] bg-gradient-to-br from-[#FFF7E1] via-[#FFE8A1]/85 to-[#FFD54F]/55 p-4 sm:p-5 lg:px-6 lg:py-4 flex flex-col justify-between shadow-[4px_4px_0px_#2A1F14]">
+      <div
+        class="lg:col-span-7 rounded-2xl border-[2.5px] border-[#2A1F14] bg-gradient-to-br from-[#FFF7E1] via-[#FFE8A1]/85 to-[#FFD54F]/55 p-4 sm:p-5 lg:px-6 lg:py-4 flex flex-col justify-between shadow-[4px_4px_0px_#2A1F14]">
         <div>
           <!-- Eyebrow Metadata on Tablet/Mobile (< lg) -->
           <div class="flex flex-wrap items-center gap-2 mb-2 lg:hidden">
-            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-[#A3B454] border-2 border-[#2A1F14] text-[#2A1F14] shadow-[2px_2px_0px_#2A1F14]">
+            <span
+              class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-[#A3B454] border-2 border-[#2A1F14] text-[#2A1F14] shadow-[2px_2px_0px_#2A1F14]">
               <span class="w-1.5 h-1.5 rounded-full bg-[#2A1F14]"></span>
               Open to Internships
             </span>
           </div>
 
           <!-- Headline -->
-          <h1
-            style="font-size: clamp(1.35rem, 2.3vw, 2.05rem);"
-            class="font-black tracking-tight text-[#2A1F14] leading-[1.15]"
-          >
+          <h1 style="font-size: clamp(1.35rem, 2.3vw, 2.05rem);"
+            class="font-black tracking-tight text-[#2A1F14] leading-[1.15]">
             Building Digital Experiences with
-            <span class="inline-block px-2 py-0.5 rounded-xl bg-[#FFD54F] border-2 border-[#2A1F14] text-[#2A1F14] shadow-[2px_2px_0px_#2A1F14]">
+            <span
+              class="inline-block px-2 py-0.5 rounded-xl bg-[#FFD54F] border-2 border-[#2A1F14] text-[#2A1F14] shadow-[2px_2px_0px_#2A1F14]">
               Code &amp; Creativity.
             </span>
           </h1>
@@ -310,17 +307,15 @@
 
           <!-- Concise Professional Description -->
           <p class="text-xs sm:text-[13.5px] text-[#2A1F14]/90 font-medium leading-relaxed mt-1.5 max-w-2xl">
-            Full-stack web development, system workflows, and clean UI/UX built iteratively with modern frameworks and AI tools.
+            Full-stack web development, system workflows, and clean UI/UX built iteratively with modern frameworks and
+            AI tools.
           </p>
         </div>
 
         <!-- Primary CTA Button -->
         <div class="flex flex-wrap items-center gap-2.5 mt-3 pt-2.5 border-t-2 border-[#2A1F14]/25">
-          <button
-            type="button"
-            id="open-contact-btn"
-            class="comic-btn min-h-[40px] inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-black bg-[#FFD54F] hover:bg-[#FFB366] border-2 border-[#2A1F14] text-[#2A1F14] shadow-[3px_3px_0px_#2A1F14] cursor-pointer"
-          >
+          <button type="button" id="open-contact-btn"
+            class="comic-btn min-h-[40px] inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-black bg-[#FFD54F] hover:bg-[#FFB366] border-2 border-[#2A1F14] text-[#2A1F14] shadow-[3px_3px_0px_#2A1F14] cursor-pointer">
             <i class="fa-solid fa-paper-plane text-xs text-[#2A1F14]" aria-hidden="true"></i>
             <span>Contact Me</span>
           </button>
@@ -331,14 +326,11 @@
       <div class="lg:col-span-5 min-h-[240px] sm:min-h-[250px] lg:min-h-0">
         <div
           class="relative w-full h-full min-h-[240px] sm:min-h-[250px] lg:min-h-[210px] rounded-2xl border-[2.5px] border-[#2A1F14] bg-gradient-to-br from-[#FFF7E1] via-[#FFE8A1] to-[#FFD54F] overflow-hidden flex items-center justify-center p-3 select-none shadow-[4px_4px_0px_#2A1F14]"
-          aria-label="Cartoonist full-stack system architecture showcase"
-        >
+          aria-label="Cartoonist full-stack system architecture showcase">
           <!-- Cartoon Sunburst Rays -->
-          <svg
-            viewBox="0 0 200 200"
+          <svg viewBox="0 0 200 200"
             class="animate-sunburst absolute -top-14 -right-14 w-48 h-48 sm:w-56 sm:h-56 text-[#FFB366]/55 pointer-events-none"
-            aria-hidden="true"
-          >
+            aria-hidden="true">
             <g id="sunburst-rays"></g>
           </svg>
 
@@ -346,14 +338,13 @@
           <div class="absolute inset-0 opacity-30 pointer-events-none halftone-card"></div>
 
           <!-- Comic Dash Orbit Ring -->
-          <div class="animate-orbit-ring hidden sm:block absolute w-40 h-40 sm:w-48 sm:h-48 xl:w-52 xl:h-52 rounded-full border-2 border-dashed border-[#2A1F14]/45 pointer-events-none"></div>
+          <div
+            class="animate-orbit-ring hidden sm:block absolute w-40 h-40 sm:w-48 sm:h-48 xl:w-52 xl:h-52 rounded-full border-2 border-dashed border-[#2A1F14]/45 pointer-events-none">
+          </div>
 
           <!-- Comic Ink Connector Lines -->
-          <svg
-            class="hidden sm:block absolute inset-0 w-full h-full pointer-events-none"
-            viewBox="0 0 100 100"
-            preserveAspectRatio="none"
-          >
+          <svg class="hidden sm:block absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 100 100"
+            preserveAspectRatio="none">
             <line x1="50" y1="48" x2="20" y2="18" stroke="#2A1F14" stroke-width="0.9" stroke-dasharray="2.2 1.8" />
             <line x1="50" y1="48" x2="80" y2="18" stroke="#2A1F14" stroke-width="0.9" stroke-dasharray="2.2 1.8" />
             <line x1="50" y1="48" x2="80" y2="74" stroke="#2A1F14" stroke-width="0.9" stroke-dasharray="2.2 1.8" />
@@ -361,24 +352,16 @@
           </svg>
 
           <!-- Center Cartoon Core Badge -->
-          <button
-            type="button"
-            data-orbit-node="core"
-            class="orbit-node-btn comic-btn relative z-10 -mt-3 sm:-mt-4 flex flex-col items-center justify-center min-w-[76px] min-h-[76px] sm:w-20 sm:h-20 xl:w-24 xl:h-24 rounded-2xl border-[2.5px] border-[#2A1F14] bg-[#A3B454] text-[#2A1F14] shadow-[4px_4px_0px_#2A1F14] cursor-pointer"
-          >
+          <button type="button" data-orbit-node="core"
+            class="orbit-node-btn comic-btn relative z-10 -mt-3 sm:-mt-4 flex flex-col items-center justify-center min-w-[76px] min-h-[76px] sm:w-20 sm:h-20 xl:w-24 xl:h-24 rounded-2xl border-[2.5px] border-[#2A1F14] bg-[#A3B454] text-[#2A1F14] shadow-[4px_4px_0px_#2A1F14] cursor-pointer">
             <i class="fa-solid fa-diagram-project text-lg xl:text-xl mb-1 text-[#2A1F14]" aria-hidden="true"></i>
             <span class="text-[10px] xl:text-[11px] font-black tracking-wide uppercase">FLOW HUB</span>
             <span class="text-[9px] font-bold text-[#2A1F14]/85">Full-Stack</span>
           </button>
 
           <!-- 4 Satellite System Nodes -->
-          <button
-            type="button"
-            data-orbit-node="ui"
-            data-default-bg="bg-[#FFE8A1]"
-            style="--tilt: -2.5deg;"
-            class="orbit-node-btn node-float-even absolute z-10 top-2.5 left-2.5 sm:top-3 sm:left-3 min-h-[40px] px-2 sm:px-2.5 py-1.5 rounded-xl border-2 border-[#2A1F14] text-left transition-colors cursor-pointer max-w-[44%] sm:max-w-none bg-[#FFE8A1] text-[#2A1F14] shadow-[3px_3px_0px_#2A1F14] hover:bg-[#FFD54F]"
-          >
+          <button type="button" data-orbit-node="ui" data-default-bg="bg-[#FFE8A1]" style="--tilt: -2.5deg;"
+            class="orbit-node-btn node-float-even absolute z-10 top-2.5 left-2.5 sm:top-3 sm:left-3 min-h-[40px] px-2 sm:px-2.5 py-1.5 rounded-xl border-2 border-[#2A1F14] text-left transition-colors cursor-pointer max-w-[44%] sm:max-w-none bg-[#FFE8A1] text-[#2A1F14] shadow-[3px_3px_0px_#2A1F14] hover:bg-[#FFD54F]">
             <div class="flex items-center gap-1.5">
               <i class="fa-solid fa-laptop-code text-xs text-[#2A1F14] shrink-0" aria-hidden="true"></i>
               <span class="text-[10.5px] sm:text-[11px] font-extrabold text-[#2A1F14] truncate">Frontend</span>
@@ -386,13 +369,8 @@
             <p class="text-[9px] sm:text-[9.5px] font-semibold text-[#4A3823] truncate mt-0.5">React • GSAP</p>
           </button>
 
-          <button
-            type="button"
-            data-orbit-node="api"
-            data-default-bg="bg-[#FFB366]"
-            style="--tilt: 2.5deg;"
-            class="orbit-node-btn node-float-odd absolute z-10 top-2.5 right-2.5 sm:top-3 sm:right-3 min-h-[40px] px-2 sm:px-2.5 py-1.5 rounded-xl border-2 border-[#2A1F14] text-left transition-colors cursor-pointer max-w-[44%] sm:max-w-none bg-[#FFB366] text-[#2A1F14] shadow-[3px_3px_0px_#2A1F14] hover:bg-[#FFD54F]"
-          >
+          <button type="button" data-orbit-node="api" data-default-bg="bg-[#FFB366]" style="--tilt: 2.5deg;"
+            class="orbit-node-btn node-float-odd absolute z-10 top-2.5 right-2.5 sm:top-3 sm:right-3 min-h-[40px] px-2 sm:px-2.5 py-1.5 rounded-xl border-2 border-[#2A1F14] text-left transition-colors cursor-pointer max-w-[44%] sm:max-w-none bg-[#FFB366] text-[#2A1F14] shadow-[3px_3px_0px_#2A1F14] hover:bg-[#FFD54F]">
             <div class="flex items-center gap-1.5">
               <i class="fa-solid fa-server text-xs text-[#2A1F14] shrink-0" aria-hidden="true"></i>
               <span class="text-[10.5px] sm:text-[11px] font-extrabold text-[#2A1F14] truncate">APIs &amp; Queues</span>
@@ -400,13 +378,8 @@
             <p class="text-[9px] sm:text-[9.5px] font-semibold text-[#4A3823] truncate mt-0.5">Node • FastAPI</p>
           </button>
 
-          <button
-            type="button"
-            data-orbit-node="ai"
-            data-default-bg="bg-[#A3B454]"
-            style="--tilt: -2deg;"
-            class="orbit-node-btn node-float-even absolute z-10 bottom-11 right-2.5 sm:bottom-12 sm:right-3 min-h-[40px] px-2 sm:px-2.5 py-1.5 rounded-xl border-2 border-[#2A1F14] text-left transition-colors cursor-pointer max-w-[44%] sm:max-w-none bg-[#A3B454] text-[#2A1F14] shadow-[3px_3px_0px_#2A1F14] hover:bg-[#FFD54F]"
-          >
+          <button type="button" data-orbit-node="ai" data-default-bg="bg-[#A3B454]" style="--tilt: -2deg;"
+            class="orbit-node-btn node-float-even absolute z-10 bottom-11 right-2.5 sm:bottom-12 sm:right-3 min-h-[40px] px-2 sm:px-2.5 py-1.5 rounded-xl border-2 border-[#2A1F14] text-left transition-colors cursor-pointer max-w-[44%] sm:max-w-none bg-[#A3B454] text-[#2A1F14] shadow-[3px_3px_0px_#2A1F14] hover:bg-[#FFD54F]">
             <div class="flex items-center gap-1.5">
               <i class="fa-solid fa-wand-magic-sparkles text-xs text-[#2A1F14] shrink-0" aria-hidden="true"></i>
               <span class="text-[10.5px] sm:text-[11px] font-extrabold text-[#2A1F14] truncate">AI &amp; RAG</span>
@@ -414,13 +387,8 @@
             <p class="text-[9px] sm:text-[9.5px] font-semibold text-[#4A3823] truncate mt-0.5">LangChain • Qdrant</p>
           </button>
 
-          <button
-            type="button"
-            data-orbit-node="data"
-            data-default-bg="bg-[#FFD54F]"
-            style="--tilt: 2deg;"
-            class="orbit-node-btn node-float-odd absolute z-10 bottom-11 left-2.5 sm:bottom-12 sm:left-3 min-h-[40px] px-2 sm:px-2.5 py-1.5 rounded-xl border-2 border-[#2A1F14] text-left transition-colors cursor-pointer max-w-[44%] sm:max-w-none bg-[#FFD54F] text-[#2A1F14] shadow-[3px_3px_0px_#2A1F14] hover:bg-[#FFB366]"
-          >
+          <button type="button" data-orbit-node="data" data-default-bg="bg-[#FFD54F]" style="--tilt: 2deg;"
+            class="orbit-node-btn node-float-odd absolute z-10 bottom-11 left-2.5 sm:bottom-12 sm:left-3 min-h-[40px] px-2 sm:px-2.5 py-1.5 rounded-xl border-2 border-[#2A1F14] text-left transition-colors cursor-pointer max-w-[44%] sm:max-w-none bg-[#FFD54F] text-[#2A1F14] shadow-[3px_3px_0px_#2A1F14] hover:bg-[#FFB366]">
             <div class="flex items-center gap-1.5">
               <i class="fa-solid fa-database text-xs text-[#2A1F14] shrink-0" aria-hidden="true"></i>
               <span class="text-[10.5px] sm:text-[11px] font-extrabold text-[#2A1F14] truncate">Data Stores</span>
@@ -429,7 +397,8 @@
           </button>
 
           <!-- Bottom Cartoon Callout Strip -->
-          <div class="absolute bottom-2 inset-x-2.5 sm:inset-x-3 flex items-center justify-center gap-1.5 text-center text-[10px] sm:text-[10.5px] font-bold text-[#2A1F14] bg-[#FFF7E1] border-2 border-[#2A1F14] rounded-lg px-2 py-1 shadow-[2px_2px_0px_#2A1F14]">
+          <div
+            class="absolute bottom-2 inset-x-2.5 sm:inset-x-3 flex items-center justify-center gap-1.5 text-center text-[10px] sm:text-[10.5px] font-bold text-[#2A1F14] bg-[#FFF7E1] border-2 border-[#2A1F14] rounded-lg px-2 py-1 shadow-[2px_2px_0px_#2A1F14]">
             <i class="fa-solid fa-bolt text-[10px] text-[#2A1F14] shrink-0" aria-hidden="true"></i>
             <span id="orbit-caption-text" class="truncate">POW! Architecture &amp; Workflow Planning</span>
           </div>
@@ -438,24 +407,17 @@
     </section>
 
     <!-- 3. FEATURED PROJECTS + 4. COMPACT SKILLS MATRIX -->
-    <section
-      id="lower-grid-zone"
-      aria-label="Featured Projects and Technical Skills"
-      class="grid grid-cols-1 lg:grid-cols-12 gap-2.5 lg:gap-3 min-h-0"
-    >
+    <section id="lower-grid-zone" aria-label="Featured Projects and Technical Skills"
+      class="grid grid-cols-1 lg:grid-cols-12 gap-2.5 lg:gap-3 min-h-0">
       <!-- Featured Projects Column (8 cols) -->
-      <div
-        id="featured-projects-zone"
-        class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-2.5 lg:gap-3 min-h-0 rounded-2xl transition-all"
-      >
+      <div id="featured-projects-zone"
+        class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-2.5 lg:gap-3 min-h-0 rounded-2xl transition-all">
         <!-- Rendered dynamically by JS -->
       </div>
 
       <!-- Compact Grouped Skills Card (4 cols) -->
-      <div
-        id="skills-matrix-zone"
-        class="lg:col-span-4 rounded-2xl border-[2.5px] border-[#2A1F14] bg-gradient-to-b from-[#FFF7E1] to-[#FFE8A1] p-3.5 sm:p-4 flex flex-col justify-between shadow-[4px_4px_0px_#2A1F14] transition-all"
-      >
+      <div id="skills-matrix-zone"
+        class="lg:col-span-4 rounded-2xl border-[2.5px] border-[#2A1F14] bg-gradient-to-b from-[#FFF7E1] to-[#FFE8A1] p-3.5 sm:p-4 flex flex-col justify-between shadow-[4px_4px_0px_#2A1F14] transition-all">
         <div class="flex items-center justify-between mb-1.5">
           <h2 class="text-xs sm:text-sm font-black uppercase tracking-wider text-[#2A1F14] flex items-center gap-1.5">
             <i class="fa-solid fa-layer-group text-xs text-[#2A1F14]" aria-hidden="true"></i>
@@ -470,56 +432,36 @@
     </section>
 
     <!-- 5. COMPACT FOOTER / CENTER-ALIGNED CONTACT & SOCIAL LINKS -->
-    <footer class="shrink-0 rounded-2xl border-[2.5px] border-[#2A1F14] bg-[#FFE8A1] px-3 sm:px-5 py-2 flex items-center justify-center text-xs shadow-[4px_4px_0px_#2A1F14]">
+    <footer
+      class="shrink-0 rounded-2xl border-[2.5px] border-[#2A1F14] bg-[#FFE8A1] px-3 sm:px-5 py-2 flex items-center justify-center text-xs shadow-[4px_4px_0px_#2A1F14]">
       <div class="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2.5 w-full">
-        <div class="inline-flex items-center rounded-lg bg-[#FFF7E1] border-2 border-[#2A1F14] shadow-[2px_2px_0px_#2A1F14] overflow-hidden max-w-full">
-          <a
-            href="mailto:hello.bscit@devportfolio.in"
-            class="min-h-[34px] inline-flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-bold text-[#2A1F14] hover:bg-[#FFD54F] transition-colors truncate"
-          >
+        <div
+          class="inline-flex items-center rounded-lg bg-[#FFF7E1] border-2 border-[#2A1F14] shadow-[2px_2px_0px_#2A1F14] overflow-hidden max-w-full">
+          <a href="mailto:hello.bscit@devportfolio.in"
+            class="min-h-[34px] inline-flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-bold text-[#2A1F14] hover:bg-[#FFD54F] transition-colors truncate">
             <i class="fa-solid fa-envelope text-[11px] text-[#2A1F14] shrink-0" aria-hidden="true"></i>
-            <span class="truncate">hello.bscit@devportfolio.in</span>
+            <span class="truncate">mauryalavkush19@gmail.com</span>
           </a>
-          <button
-            type="button"
-            data-copy-email
-            title="Copy email address"
-            aria-label="Copy email address"
-            class="min-h-[34px] min-w-[34px] flex items-center justify-center px-2 py-1 border-l-2 border-[#2A1F14] bg-[#FFD54F] text-[#2A1F14] hover:bg-[#FFB366] transition-colors cursor-pointer shrink-0"
-          >
+          <button type="button" data-copy-email title="Copy email address" aria-label="Copy email address"
+            class="min-h-[34px] min-w-[34px] flex items-center justify-center px-2 py-1 border-l-2 border-[#2A1F14] bg-[#FFD54F] text-[#2A1F14] hover:bg-[#FFB366] transition-colors cursor-pointer shrink-0">
             <i class="copy-email-icon fa-regular fa-copy text-[11px] text-[#2A1F14]" aria-hidden="true"></i>
           </button>
         </div>
 
-        <a
-          href="https://github.com"
-          target="_blank"
-          rel="noreferrer"
-          aria-label="GitHub Profile"
-          class="comic-btn min-h-[34px] inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FFF7E1] border-2 border-[#2A1F14] shadow-[2px_2px_0px_#2A1F14] hover:bg-[#FFD54F] text-[11px] font-extrabold text-[#2A1F14]"
-        >
+        <a href="https://codelavkush.github.io/portfolio/" target="_blank" rel="noreferrer" aria-label="GitHub Profile"
+          class="comic-btn min-h-[34px] inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FFF7E1] border-2 border-[#2A1F14] shadow-[2px_2px_0px_#2A1F14] hover:bg-[#FFD54F] text-[11px] font-extrabold text-[#2A1F14]">
           <i class="fa-brands fa-github text-xs text-[#2A1F14]" aria-hidden="true"></i>
           <span>GitHub</span>
         </a>
 
-        <a
-          href="https://linkedin.com"
-          target="_blank"
-          rel="noreferrer"
-          aria-label="LinkedIn Profile"
-          class="comic-btn min-h-[34px] inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FFB366] border-2 border-[#2A1F14] shadow-[2px_2px_0px_#2A1F14] hover:bg-[#FFD54F] text-[11px] font-extrabold text-[#2A1F14]"
-        >
+        <a href="https://linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn Profile"
+          class="comic-btn min-h-[34px] inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FFB366] border-2 border-[#2A1F14] shadow-[2px_2px_0px_#2A1F14] hover:bg-[#FFD54F] text-[11px] font-extrabold text-[#2A1F14]">
           <i class="fa-brands fa-linkedin text-xs text-[#2A1F14]" aria-hidden="true"></i>
           <span>LinkedIn</span>
         </a>
 
-        <a
-          href="https://devportfolio.in"
-          target="_blank"
-          rel="noreferrer"
-          aria-label="Portfolio Website"
-          class="comic-btn min-h-[34px] inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#A3B454] border-2 border-[#2A1F14] shadow-[2px_2px_0px_#2A1F14] hover:bg-[#FFD54F] text-[11px] font-extrabold text-[#2A1F14]"
-        >
+        <a href="https://devportfolio.in" target="_blank" rel="noreferrer" aria-label="Portfolio Website"
+          class="comic-btn min-h-[34px] inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#A3B454] border-2 border-[#2A1F14] shadow-[2px_2px_0px_#2A1F14] hover:bg-[#FFD54F] text-[11px] font-extrabold text-[#2A1F14]">
           <i class="fa-solid fa-globe text-xs text-[#2A1F14]" aria-hidden="true"></i>
           <span>Portfolio</span>
         </a>
@@ -528,37 +470,26 @@
   </div>
 
   <!-- PROJECT DETAIL MODAL OVERLAY -->
-  <div
-    id="project-modal-backdrop"
+  <div id="project-modal-backdrop"
     class="hidden fixed inset-0 z-50 bg-[#2A1F14]/75 backdrop-blur-sm items-center justify-center p-3 sm:p-5 overflow-y-auto"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="modal-project-title"
-  >
-    <div
-      id="project-modal-dialog"
-      class="modal-pop w-full max-w-3xl max-h-[90dvh] overflow-y-auto my-auto rounded-2xl border-[3px] border-[#2A1F14] bg-gradient-to-b from-[#FFF7E1] via-[#FFE8A1] to-[#FFF7E1] text-[#2A1F14] shadow-[6px_6px_0px_#2A1F14] sm:shadow-[8px_8px_0px_#2A1F14] p-4 sm:p-7"
-    >
+    role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div id="project-modal-dialog"
+      class="modal-pop w-full max-w-3xl max-h-[90dvh] overflow-y-auto my-auto rounded-2xl border-[3px] border-[#2A1F14] bg-gradient-to-b from-[#FFF7E1] via-[#FFE8A1] to-[#FFF7E1] text-[#2A1F14] shadow-[6px_6px_0px_#2A1F14] sm:shadow-[8px_8px_0px_#2A1F14] p-4 sm:p-7">
       <!-- Dynamic Project Modal Content -->
       <div id="project-modal-body"></div>
     </div>
   </div>
 
   <!-- CONTACT MODAL OVERLAY -->
-  <div
-    id="contact-modal-backdrop"
+  <div id="contact-modal-backdrop"
     class="hidden fixed inset-0 z-50 bg-[#2A1F14]/75 backdrop-blur-sm items-center justify-center p-3 sm:p-5 overflow-y-auto"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="contact-modal-title"
-  >
-    <div
-      id="contact-modal-dialog"
-      class="modal-pop w-full max-w-lg max-h-[90dvh] overflow-y-auto my-auto rounded-2xl border-[3px] border-[#2A1F14] bg-gradient-to-b from-[#FFF7E1] to-[#FFE8A1] text-[#2A1F14] shadow-[6px_6px_0px_#2A1F14] sm:shadow-[8px_8px_0px_#2A1F14] p-4 sm:p-6"
-    >
+    role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div id="contact-modal-dialog"
+      class="modal-pop w-full max-w-lg max-h-[90dvh] overflow-y-auto my-auto rounded-2xl border-[3px] border-[#2A1F14] bg-gradient-to-b from-[#FFF7E1] to-[#FFE8A1] text-[#2A1F14] shadow-[6px_6px_0px_#2A1F14] sm:shadow-[8px_8px_0px_#2A1F14] p-4 sm:p-6">
       <div class="flex items-start justify-between gap-3 pb-3.5 border-b-2 border-[#2A1F14]">
         <div>
-          <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10.5px] font-black bg-[#A3B454] border border-[#2A1F14] text-[#2A1F14] uppercase tracking-wider">
+          <span
+            class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10.5px] font-black bg-[#A3B454] border border-[#2A1F14] text-[#2A1F14] uppercase tracking-wider">
             <i class="fa-solid fa-briefcase text-[10px]" aria-hidden="true"></i>
             <span>Open to Internships</span>
           </span>
@@ -566,29 +497,23 @@
             Contact
           </h2>
         </div>
-        <button
-          type="button"
-          id="close-contact-modal-btn"
-          aria-label="Close contact dialog"
-          class="comic-btn min-w-[40px] min-h-[40px] flex items-center justify-center p-2 rounded-xl border-2 border-[#2A1F14] bg-[#FFB366] text-[#2A1F14] hover:bg-[#FFD54F] shadow-[2px_2px_0px_#2A1F14] cursor-pointer shrink-0"
-        >
+        <button type="button" id="close-contact-modal-btn" aria-label="Close contact dialog"
+          class="comic-btn min-w-[40px] min-h-[40px] flex items-center justify-center p-2 rounded-xl border-2 border-[#2A1F14] bg-[#FFB366] text-[#2A1F14] hover:bg-[#FFD54F] shadow-[2px_2px_0px_#2A1F14] cursor-pointer shrink-0">
           <i class="fa-solid fa-xmark text-sm text-[#2A1F14]" aria-hidden="true"></i>
         </button>
       </div>
 
       <!-- Direct Email Copy Box -->
-      <div class="mt-4 p-3 rounded-xl bg-[#FFF7E1] border-2 border-[#2A1F14] shadow-[2px_2px_0px_#2A1F14] flex items-center justify-between gap-2">
+      <div
+        class="mt-4 p-3 rounded-xl bg-[#FFF7E1] border-2 border-[#2A1F14] shadow-[2px_2px_0px_#2A1F14] flex items-center justify-between gap-2">
         <div class="flex items-center gap-2.5 min-w-0">
           <i class="fa-solid fa-envelope text-sm text-[#2A1F14] shrink-0" aria-hidden="true"></i>
           <span class="text-xs sm:text-sm font-mono font-bold truncate text-[#2A1F14]">
-            hello.bscit@devportfolio.in
+            mauryalavkush19@gmail.com
           </span>
         </div>
-        <button
-          type="button"
-          data-copy-email
-          class="comic-btn min-h-[38px] inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-extrabold bg-[#FFD54F] hover:bg-[#FFB366] text-[#2A1F14] border-2 border-[#2A1F14] shadow-[2px_2px_0px_#2A1F14] shrink-0 cursor-pointer"
-        >
+        <button type="button" data-copy-email
+          class="comic-btn min-h-[38px] inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-extrabold bg-[#FFD54F] hover:bg-[#FFB366] text-[#2A1F14] border-2 border-[#2A1F14] shadow-[2px_2px_0px_#2A1F14] shrink-0 cursor-pointer">
           <i class="copy-email-icon fa-regular fa-copy text-xs text-[#2A1F14]" aria-hidden="true"></i>
           <span class="copy-email-label">Copy</span>
         </button>
@@ -601,65 +526,41 @@
             <label for="sender-name" class="block text-[11px] font-bold text-[#2A1F14] mb-1">
               Your Name
             </label>
-            <input
-              id="sender-name"
-              type="text"
-              required
-              placeholder="Hiring Manager / Team"
-              class="w-full px-3 py-2 rounded-xl text-xs font-medium bg-[#FFF7E1] border-2 border-[#2A1F14] text-[#2A1F14] placeholder:text-[#4A3823]/60 focus:outline-none focus:bg-[#FFD54F]/40"
-            />
+            <input id="sender-name" type="text" required placeholder="Hiring Manager / Team"
+              class="w-full px-3 py-2 rounded-xl text-xs font-medium bg-[#FFF7E1] border-2 border-[#2A1F14] text-[#2A1F14] placeholder:text-[#4A3823]/60 focus:outline-none focus:bg-[#FFD54F]/40" />
           </div>
           <div>
             <label for="sender-email" class="block text-[11px] font-bold text-[#2A1F14] mb-1">
               Your Email
             </label>
-            <input
-              id="sender-email"
-              type="email"
-              required
-              placeholder="name@company.com"
-              class="w-full px-3 py-2 rounded-xl text-xs font-medium bg-[#FFF7E1] border-2 border-[#2A1F14] text-[#2A1F14] placeholder:text-[#4A3823]/60 focus:outline-none focus:bg-[#FFD54F]/40"
-            />
+            <input id="sender-email" type="email" required placeholder="name@company.com"
+              class="w-full px-3 py-2 rounded-xl text-xs font-medium bg-[#FFF7E1] border-2 border-[#2A1F14] text-[#2A1F14] placeholder:text-[#4A3823]/60 focus:outline-none focus:bg-[#FFD54F]/40" />
           </div>
         </div>
         <div>
           <label for="sender-message" class="block text-[11px] font-bold text-[#2A1F14] mb-1">
             Message
           </label>
-          <textarea
-            id="sender-message"
-            rows="3"
-            required
+          <textarea id="sender-message" rows="3" required
             placeholder="Hello! We'd love to discuss a Full-Stack / Software Engineering internship role..."
-            class="w-full px-3 py-2 rounded-xl text-xs font-medium bg-[#FFF7E1] border-2 border-[#2A1F14] text-[#2A1F14] placeholder:text-[#4A3823]/60 focus:outline-none focus:bg-[#FFD54F]/40 resize-none"
-          ></textarea>
+            class="w-full px-3 py-2 rounded-xl text-xs font-medium bg-[#FFF7E1] border-2 border-[#2A1F14] text-[#2A1F14] placeholder:text-[#4A3823]/60 focus:outline-none focus:bg-[#FFD54F]/40 resize-none"></textarea>
         </div>
 
         <div class="flex flex-col-reverse sm:flex-row sm:items-center justify-between gap-3 pt-1">
           <div class="flex items-center justify-center sm:justify-start gap-4 text-xs font-bold text-[#2A1F14]">
-            <a
-              href="https://github.com"
-              target="_blank"
-              rel="noreferrer"
-              class="min-h-[36px] inline-flex items-center gap-1.5 px-2 py-1 rounded-lg hover:bg-[#FFF7E1] transition-colors"
-            >
+            <a href="https://github.com" target="_blank" rel="noreferrer"
+              class="min-h-[36px] inline-flex items-center gap-1.5 px-2 py-1 rounded-lg hover:bg-[#FFF7E1] transition-colors">
               <i class="fa-brands fa-github text-sm" aria-hidden="true"></i>
               <span>GitHub</span>
             </a>
-            <a
-              href="https://linkedin.com"
-              target="_blank"
-              rel="noreferrer"
-              class="min-h-[36px] inline-flex items-center gap-1.5 px-2 py-1 rounded-lg hover:bg-[#FFF7E1] transition-colors"
-            >
+            <a href="https://linkedin.com" target="_blank" rel="noreferrer"
+              class="min-h-[36px] inline-flex items-center gap-1.5 px-2 py-1 rounded-lg hover:bg-[#FFF7E1] transition-colors">
               <i class="fa-brands fa-linkedin text-sm" aria-hidden="true"></i>
               <span>LinkedIn</span>
             </a>
           </div>
-          <button
-            type="submit"
-            class="comic-btn min-h-[40px] w-full sm:w-auto justify-center inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-black bg-[#FFD54F] hover:bg-[#FFB366] text-[#2A1F14] border-2 border-[#2A1F14] shadow-[3px_3px_0px_#2A1F14] cursor-pointer"
-          >
+          <button type="submit"
+            class="comic-btn min-h-[40px] w-full sm:w-auto justify-center inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-black bg-[#FFD54F] hover:bg-[#FFB366] text-[#2A1F14] border-2 border-[#2A1F14] shadow-[3px_3px_0px_#2A1F14] cursor-pointer">
             <i class="fa-solid fa-paper-plane text-xs text-[#2A1F14]" aria-hidden="true"></i>
             <span id="contact-submit-label">Send Message</span>
           </button>
@@ -1263,7 +1164,7 @@
           'BSC INFORMATION TECHNOLOGY STUDENT - FULL-STACK DEVELOPER',
           'Status: Open to Internships',
           'Role: Full-Stack Developer | BSc IT Student | UI/UX Enthusiast',
-          'Email: hello.bscit@devportfolio.in | GitHub: github.com | LinkedIn: linkedin.com',
+          'Email: mauryalavkush19@gmail.com | GitHub: github.com/codelavkush | LinkedIn: linkedin.com/in/lavkush-maurya-198487372',
           '--------------------------------------------------------------------------------',
           'SUMMARY',
           'BSc Information Technology student focused on system architecture, workflow planning,',
@@ -1368,7 +1269,7 @@
       // Copy Email Address to Clipboard
       function handleCopyEmail() {
         if (navigator.clipboard) {
-          navigator.clipboard.writeText(PORTFOLIO_DATA.email).catch(() => {});
+          navigator.clipboard.writeText(PORTFOLIO_DATA.email).catch(() => { });
         }
 
         document.querySelectorAll('.copy-email-icon').forEach((icon) => {
@@ -1528,4 +1429,5 @@
     })();
   </script>
 </body>
+
 </html>
